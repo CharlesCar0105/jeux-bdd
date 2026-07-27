@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# 
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JeuxLibrary", "JeuxLibrary\JeuxLibrary.csproj", "{269192D6-6F3E-4229-8B3A-B1603FC46B01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JeuxTests", "JeuxTests\JeuxTests.csproj", "{58315FC7-67FF-429B-BE5B-3E648F9EAF19}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{269192D6-6F3E-4229-8B3A-B1603FC46B01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{269192D6-6F3E-4229-8B3A-B1603FC46B01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{269192D6-6F3E-4229-8B3A-B1603FC46B01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{269192D6-6F3E-4229-8B3A-B1603FC46B01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{58315FC7-67FF-429B-BE5B-3E648F9EAF19}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58315FC7-67FF-429B-BE5B-3E648F9EAF19}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58315FC7-67FF-429B-BE5B-3E648F9EAF19}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58315FC7-67FF-429B-BE5B-3E648F9EAF19}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
